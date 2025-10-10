@@ -27,10 +27,10 @@ url = st.text_input("Enter the Blog URL:")
 # Default voice (only one option now)
 voice_id = "pNInz6obpgDQGcFmaJgB"  # Arjun (Male, default)
 
-# LLM Provider selection (only OpenAI & Ollama)
+# LLM Provider selection (DeepSeek & Ollama)
 llm_provider = st.selectbox(
     "🤖 Choose LLM Provider",
-    ["OpenAI", "Ollama (Mistral)"]
+    ["DeepSeek", "Ollama (Mistral)"]
 )
 
 generate_button = st.button("🎙️ Generate Podcast")
